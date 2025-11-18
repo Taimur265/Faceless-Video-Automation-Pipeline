@@ -1,0 +1,29 @@
+[SCENE 1]
+Welcome to the future of content creation.
+MEDIA: futuristic technology
+TYPE: video
+
+[SCENE 2]
+With AI-powered automation, creating professional videos has never been easier.
+MEDIA: artificial intelligence robot
+TYPE: video
+
+[SCENE 3]
+Simply provide your script, and watch as your vision comes to life.
+MEDIA: creative workspace studio
+TYPE: video
+
+[SCENE 4]
+Choose from multiple platforms - YouTube, TikTok, Instagram, and more.
+MEDIA: social media apps
+TYPE: video
+
+[SCENE 5]
+Customize your videos with different voices, music, and captions.
+MEDIA: audio recording studio
+TYPE: video
+
+[SCENE 6]
+Start creating amazing content today!
+MEDIA: success celebration
+TYPE: video

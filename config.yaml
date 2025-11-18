@@ -1,0 +1,97 @@
+# Faceless Video Automation Pipeline Configuration
+
+# API Keys (override with environment variables)
+api_keys:
+  elevenlabs: ${ELEVENLABS_API_KEY}
+  pexels: ${PEXELS_API_KEY}
+  pixabay: ${PIXABAY_API_KEY}
+
+# TTS Settings
+tts:
+  default_provider: "gtts"  # gtts, elevenlabs
+  elevenlabs:
+    voice_id: "21m00Tcm4TlvDq8ikWAM"  # Rachel
+    model: "eleven_monolingual_v1"
+    stability: 0.5
+    similarity_boost: 0.75
+  gtts:
+    lang: "en"
+    slow: false
+
+# Media Settings
+media:
+  default_provider: "pexels"  # pexels, pixabay
+  cache_enabled: true
+  cache_dir: "./cache/media"
+  max_results: 10
+  preferred_orientation: "landscape"  # landscape, portrait, square
+
+# Video Settings
+video:
+  default_resolution: [1920, 1080]
+  default_fps: 30
+  default_codec: "libx264"
+  default_audio_codec: "aac"
+  transition_duration: 0.5
+  default_transition: "crossfade"  # crossfade, fade, slide
+
+# Caption Settings
+captions:
+  enabled: true
+  font: "Arial-Bold"
+  font_size: 48
+  color: "white"
+  stroke_color: "black"
+  stroke_width: 2
+  position: "bottom"  # top, center, bottom
+  animation: "fade"  # fade, typewriter, bounce
+  max_chars_per_line: 40
+
+# Background Music
+audio:
+  music_volume: 0.3
+  voice_volume: 1.0
+  fade_duration: 2.0
+  normalize: true
+
+# Export Presets
+export:
+  output_dir: "./output"
+  presets:
+    youtube:
+      resolution: [1920, 1080]
+      fps: 30
+      bitrate: "8M"
+      audio_bitrate: "192k"
+    youtube_shorts:
+      resolution: [1080, 1920]
+      fps: 30
+      bitrate: "6M"
+      audio_bitrate: "128k"
+    tiktok:
+      resolution: [1080, 1920]
+      fps: 30
+      bitrate: "6M"
+      audio_bitrate: "128k"
+    instagram_reels:
+      resolution: [1080, 1920]
+      fps: 30
+      bitrate: "6M"
+      audio_bitrate: "128k"
+    instagram_feed:
+      resolution: [1080, 1080]
+      fps: 30
+      bitrate: "5M"
+      audio_bitrate: "128k"
+    twitter:
+      resolution: [1280, 720]
+      fps: 30
+      bitrate: "5M"
+      audio_bitrate: "128k"
+
+# Pipeline Settings
+pipeline:
+  temp_dir: "./temp"
+  cleanup_temp: true
+  parallel_downloads: 4
+  retry_attempts: 3
